@@ -23,7 +23,9 @@ def main() -> None:
     assert 1 <= code_points <= 200, f"text is {code_points} code points"
     assert TEXT.strip(), "text must not be only white space"
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.parent.chmod(0o755)
     OUTPUT_PATH.write_text(TEXT, encoding="utf-8")
+    OUTPUT_PATH.chmod(0o644)
 
 
 if __name__ == "__main__":
