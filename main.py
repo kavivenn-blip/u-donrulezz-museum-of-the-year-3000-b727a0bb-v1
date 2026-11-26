@@ -2,7 +2,7 @@
 
 A program that writes one short text to /output/entry.txt: the museum
 label a museum in the year 3000 places next to an ordinary object from
-today — a group chat. The label is 114 Unicode code points long.
+today — a parking meter. The label is 145 Unicode code points long.
 
 Python 3.13, standard library only. No network, no dependencies,
 no randomness, no timestamps: every run writes the same bytes.
@@ -11,8 +11,9 @@ no randomness, no timestamps: every run writes the same bytes.
 from pathlib import Path
 
 TEXT = (
-    "Group chat, c. 2024. Forty-seven members, zero decisions. "
-    "The final message, sent at 2:14 a.m., reads only: \"lol\"."
+    "Parking meter, c. 2023. Humans fed it coins so their cars could "
+    "legally stand still. It never once accepted an apology, and it "
+    "never gave change."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
